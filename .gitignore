@@ -229,3 +229,5 @@ dmypy.json
 cover/
 .tox/
 uv.lock
+# Local Python environment
+env-service-speech-to-speech/
